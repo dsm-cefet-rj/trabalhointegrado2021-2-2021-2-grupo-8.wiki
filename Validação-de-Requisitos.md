@@ -1,28 +1,28 @@
-# Validação de requisitos
+# Priorização de Requisitos
 
-* Manter tarefa: O gerente da equipe consegue criar tarefas, consegue editá-las ou até mesmo excluir.
+1. Manter tarefa: O gerente da equipe consegue criar tarefas, consegue editá-las ou até mesmo excluir.
 
-* Assumir tarefa: O membro da equipe é responsável por atribuir uma tarefa a si mesmo.
+2. Manter membros: O gerente da equipe pode colocar e excluir membros da equipe.
 
-* Atribuir tarefa a um membro: O gerente da equipe consegue referenciar uma tarefa para um determinado membro.
+3. Assumir tarefa: O membro da equipe é responsável por atribuir uma tarefa a si mesmo.
 
-* Finalizar tarefa: O membro da equipe é responsável por finalizar a tarefa atribuída a ele.
+4. Finalizar tarefa: O membro da equipe é responsável por finalizar a tarefa atribuída a ele.
 
-* Manter membros: O gerente da equipe pode colocar e excluir membros da equipe.
+5. Atribuir tarefa a um membro: O gerente da equipe consegue referenciar uma tarefa para um determinado membro.
 
-* Manter eventos no calendário: O gerente da equipe consegue criar eventos, consegue editá-las ou até mesmo excluir.
+6. Manter eventos no calendário: O gerente da equipe consegue criar eventos, consegue editá-las ou até mesmo excluir.
 
-* Consultar eventos: O membro da equipe é responsável por prestar atenção ao calendário.
+7. Consultar eventos: O membro da equipe é responsável por prestar atenção ao calendário.
 
 ## Matriz CRUD
 | Funcionalidade x Entidade |  Membro  |  Tarefa  |  Evento  |
 | ---------- | ---------- | ---------- | ---------- |
 |  Manter tarefa |   |  CRUD |   |
-|  Atribuir tarefa |   | C |   |
-|  Manter membros | CD |   |   |
+|  Atribuir tarefa |   | RU |   |
+|  Manter membros | RU |   |   |
 |  Manter eventos |   |   | CRUD |
-|  Assumir tarefa |   | R |   |
-|  Finalizar tarefa |   | U |   |
+|  Assumir tarefa | RU | RU |   |
+|  Finalizar tarefa | RU | RU |   |
 |  Consultar eventos |   |   | R |
 
 
