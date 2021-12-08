@@ -20,11 +20,11 @@
 | Funcionalidade x Entidade |  Membro  |  Tarefa  |  Evento  |
 | ---------- | ---------- | ---------- | ---------- |
 |  Manter tarefa |   |  CRUD |   |
-|  Atribuir tarefa | RU | RU |   |
+|  Atribuir tarefa |  | RU |   |
 |  Manter equipe| RU |   |   |
 |  Manter eventos |   |   | CRUD |
-|  Assumir tarefa | RU | RU |   |
-|  Finalizar tarefa | RU | RU |   |
+|  Assumir tarefa |  | RU |   |
+|  Finalizar tarefa |  | RU |   |
 |  Consultar eventos |   |   | R |
 
 
