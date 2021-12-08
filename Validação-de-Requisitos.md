@@ -36,3 +36,8 @@
 |  Assumir tarefa | X |   |   
 |  Finalizar tarefa | X |   |   
 |  Consultar eventos | X |   |
+
+## Responsabilidades
+* Tarefas: Nickolas
+* Eventos: Arthur
+* Membros: Vinicius
