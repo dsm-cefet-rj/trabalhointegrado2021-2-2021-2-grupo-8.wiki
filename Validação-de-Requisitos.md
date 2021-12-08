@@ -6,7 +6,7 @@
 
 3. Assumir tarefa: O membro da equipe é responsável por atribuir uma tarefa a si mesmo.
 
-4. Finalizar tarefa/Reportar problema: O membro da equipe é responsável por finalizar a tarefa atribuída a ele.
+4. Finalizar tarefa/Reportar problema: O membro da equipe é responsável por finalizar a tarefa atribuída a ele ou reportar qualquer problema que impeça sua conclusão.
 
 5. Atribuir tarefa a um membro: O gerente da equipe consegue referenciar uma tarefa para um determinado membro.
 
