@@ -18,7 +18,7 @@
 | Funcionalidade x Entidade |  Membro  |  Tarefa  |  Evento  |
 | ---------- | ---------- | ---------- | ---------- |
 |  Manter tarefa |   |  CRUD |   |
-|  Atribuir tarefa |   | RU |   |
+|  Atribuir tarefa | RU | RU |   |
 |  Manter membros | RU |   |   |
 |  Manter eventos |   |   | CRUD |
 |  Assumir tarefa | RU | RU |   |
