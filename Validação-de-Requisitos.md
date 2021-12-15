@@ -33,10 +33,10 @@
 |  Atribuir tarefa |   | X |  
 |  Manter equipe|   | X |   
 |  Manter eventos |   | X |   
-|  Assumir tarefa | X |   |   
-|  Finalizar tarefa | X |   | 
-|  Reportar problema | X |   | 
-|  Consultar eventos | X |   |
+|  Assumir tarefa | X | X |   
+|  Finalizar tarefa | X | X | 
+|  Reportar problema | X | X | 
+|  Consultar eventos | X | X |
 
 ## Responsabilidades
 * Tarefas: Nickolas
