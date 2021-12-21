@@ -4,6 +4,12 @@ Para que se pudesse propor o início do Gerenciamento do Projeto, houve uma pesq
 
 O investimento em marketing considerado para conquistar um novo cliente foi de 40% dos gastos do período
 
+Despesas fixas por 3 meses (tempo de execução do projeto):
+* [Salario médio de um Gerente de Projetos](https://www.glassdoor.com.br/Sal%C3%A1rios/gerente-de-projetos-sal%C3%A1rio-SRCH_KO0,19.htm) é de R$10.000,00. É indicado pelo PMI que cada Gerente administre no máximo 3 projetos, portanto 10.000/3 ≈ 3.333. Tendo isso em mente consideraremos o salário de 3500 para cada um dos 3 Gerentes de Projetos que temos administrando, totalizando como despesa fixa **R$10.500,00**
+* [Salario médio de um Desenvolvedor de Software](https://www.glassdoor.com.br/Sal%C3%A1rios/desenvolvedor-de-software-sal%C3%A1rio-SRCH_KO0,25.htm) é de R$4.700,00. Tendo em vista que os desenvolvedores trabalharão no projeto part-time, ou seja, durante menos que 8 horas diária e também a faixa salarial de um estagiário (de R$1.000,00 à R$1.800,00), consideraremos para cada desenvolvedor o salário de R$1.500,00. Dado que possuímos 3 desenvolvedores para esse projeto, teremos de despesa fixa **R$4.500,00**.
+
+Com isso totalizaremos **R$15.000,00** por mês durante um período de 3 meses.
+ 
 ## Valor Presente Líquido (VPL)
 
 ### Tabela VPL
@@ -120,3 +126,4 @@ O IBC médio previsto para o fim dos 24 meses é de 1,21.
 * Concorrentes bem estabelecidos no mercado como Trello, Notion e WorkStreams.
 * Difícil migração de possíveis clientes que já utilizam de outras ferramentas
 
+[Acesso ao google sheets com tabela](https://docs.google.com/spreadsheets/d/1HjwlqMgJIX85KQAqKURbBaViVdO8gh6UfqD9XL6KUmQ/edit?usp=sharing)
