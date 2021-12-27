@@ -10,84 +10,84 @@ Despesas fixas por 3 meses (tempo de execução do projeto):
 
 Com isso totalizaremos **R$15.000,00** por mês durante um período de 3 meses.
 
-A estratégia de Marketing nesse período será usar as plataformas do Meta (Facebook, Instagram e Messenger) para as propagandas. O investimento de Marketing feito nesse período de 3 meses será de R$20,00 por dia totalizando R$600,00 por mês. Esse formato de propagando com essa quantia investida alcançará entre 1.800 e 5.300 pessoas e de 66 a 192 cliques por dia. Vamos considerar que 1% do mínimo de pessoas façam a assinatura paga, nesse caso seria 1 pessoa por dia, um total de 30 no mês.
+A estratégia de Marketing nesse período será usar as plataformas do Meta (Facebook, Instagram e Messenger) para as propagandas. Não haverá investimento durante o período de desenvolvimento do projeto (3 primeiros meses), nem clientes e consequentemente não haverá receita. O investimento de Marketing para os meses seguintes os valores irão variar com a expectativa de atrair mais clientes e tentar trazer retorno de forma viável. Nos cinco meses após o desenvolvimento optaremos por subir o orçamento do marketing para R$1500,00 e após esse período haverá um novo aumento, dessa vez para R$2400,00, até o fim do projeto. Iremos sempre considerar que 1% do mínimo de pessoas que clicaram no anúncio optem pela assinatura paga. Com o primeiro investimento esse número mínimo de pessoas clicando no anúncio será de 166 pesoas por dia. Já no segundo investimento, de R$2400,00, o mnimo será 265 pessoas. Todos os cálculos envolvendo cliente são arredondados para não terem casas decimais pois se tratam de pessoas. 
 
 Para o Churn Rate consideraremos que, se tratando de uma startup, [gire em torno de 4 a 5% ao mês.](https://www.zendesk.com.br/blog/churn-rate/) Porém, com os arrendodamentos da quantidade de usuarios novos e cancelamentos esse número pode variar.
 
 Em relação aos meses seguintes, as despesas salariais serão de 1/3 (somente um gerente e um desenvolvedor) do valor da etapa de desenvolvimento para eventuais manutenções no produto.
 
-Para os meses seguintes os valores de Marketing irão variar na expectativa de atrair mais clientes e tentar trazer retorno de forma viável. Nos cinco meses após o desenvolvimento optaremos por subir o orçamento do marketing para R$1500,00 e após esse período haverá um novo aumento, dessa vez para R$2400,00, até o fim do projeto.
+
 
 ## Valor Presente Líquido (VPL)
 
 ### Tabela VPL
 
-| Período | Receita | VP Receita (r = 4.25% a.m.) | Despesa | VP Despesa (r = 4.25% a.m.) | Índice Benefício Custo (IBC) | Despesa salários | Despesa Marketing |
-| ------- | ------- | --------------------------- | ------- | --------------------------- | ---------------------------- | ---------------- | ----------------- |
-| 0       | 0       | 0.00                        | 15600   | 15600.00                    | 0.00                         | 15000            | 600               |
-| 1       | 840     | 805.76                      | 15600   | 14964.03                    | 0.03                         | 15000            | 600               |
-| 2       | 1680    | 1545.81                     | 15600   | 14353.98                    | 0.05                         | 15000            | 600               |
-| 3       | 2520    | 2224.19                     | 6500    | 5737.00                     | 0.09                         | 5000             | 1500              |
-| 4       | 4230    | 3581.26                     | 6500    | 5503.12                     | 0.16                         | 5000             | 1500              |
-| 5       | 5940    | 4823.99                     | 6500    | 5278.77                     | 0.23                         | 5000             | 1500              |
-| 6       | 7650    | 5959.43                     | 6500    | 5063.57                     | 0.31                         | 5000             | 1500              |
-| 7       | 9360    | 6994.29                     | 6500    | 4857.14                     | 0.41                         | 5000             | 1500              |
-| 8       | 11070   | 7934.86                     | 6500    | 4659.13                     | 0.50                         | 5000             | 1500              |
-| 9       | 13620   | 9364.67                     | 7400    | 5088.00                     | 0.61                         | 5000             | 2400              |
-| 10      | 16170   | 10664.72                    | 7400    | 4880.58                     | 0.73                         | 5000             | 2400              |
-| 11      | 18720   | 11843.20                    | 7400    | 4681.61                     | 0.85                         | 5000             | 2400              |
-| 12      | 21270   | 12907.87                    | 7400    | 4490.75                     | 0.98                         | 5000             | 2400              |
-| 13      | 23820   | 13866.06                    | 7400    | 4307.67                     | 1.11                         | 5000             | 2400              |
-| 14      | 26370   | 14724.66                    | 7400    | 4132.06                     | 1.25                         | 5000             | 2400              |
-| 15      | 28920   | 15490.21                    | 7400    | 3963.61                     | 1.40                         | 5000             | 2400              |
-| 16      | 31470   | 16168.87                    | 7400    | 3802.02                     | 1.54                         | 5000             | 2400              |
-| 17      | 34020   | 16766.45                    | 7400    | 3647.02                     | 1.69                         | 5000             | 2400              |
-| 18      | 36570   | 17288.44                    | 7400    | 3498.34                     | 1.84                         | 5000             | 2400              |
-| 19      | 39120   | 17740.00                    | 7400    | 3355.73                     | 1.99                         | 5000             | 2400              |
-| 20      | 41670   | 18126.01                    | 7400    | 3218.92                     | 2.15                         | 5000             | 2400              |
-| 21      | 44220   | 18451.06                    | 7400    | 3087.69                     | 2.30                         | 5000             | 2400              |
-| 22      | 46770   | 18719.49                    | 7400    | 2961.82                     | 2.46                         | 5000             | 2400              |
-| 23      | 49320   | 18935.36                    | 7400    | 2841.07                     | 2.62                         | 5000             | 2400              |
-| 24      | 51870   | 19102.52                    | 7400    | 2725.25                     | 2.78                         | 5000             | 2400              |
-| Média   |         |                             |         |                             | 1.12                         |                  |                   |
+| Período | Receita | VP Receita (r = 4.25% a.a.) | Despesa | VP Despesa (r = 4.25% a.a.) | Índice Benefício Custo (IBC) | Despesa  salários | Despesa  Marketing |
+| ------- | ------- | --------------------------- | ------- | --------------------------- | ---------------------------- | ----------------- | ------------------ |
+| 0       | 0       | 0.00                        | 15000   | 15000.00                    | 0.00                         | 15000             | 0                  |
+| 1       | 0       | 0.00                        | 15000   | 14388.49                    | 0.00                         | 15000             | 0                  |
+| 2       | 0       | 0.00                        | 15000   | 13801.91                    | 0.00                         | 15000             | 0                  |
+| 3       | 0       | 0.00                        | 6500    | 5737.00                     | 0.00                         | 5000              | 1500               |
+| 4       | 1710    | 1447.74                     | 6500    | 5503.12                     | 0.03                         | 5000              | 1500               |
+| 5       | 3420    | 2777.45                     | 6500    | 5278.77                     | 0.08                         | 5000              | 1500               |
+| 6       | 5130    | 3996.33                     | 6500    | 5063.57                     | 0.14                         | 5000              | 1500               |
+| 7       | 6840    | 5111.21                     | 6500    | 4857.14                     | 0.22                         | 5000              | 1500               |
+| 8       | 8550    | 6128.55                     | 6500    | 4659.13                     | 0.31                         | 5000              | 1500               |
+| 9       | 11100   | 7632.00                     | 7400    | 5088.00                     | 0.40                         | 5000              | 2400               |
+| 10      | 13650   | 9002.68                     | 7400    | 4880.58                     | 0.51                         | 5000              | 2400               |
+| 11      | 16200   | 10248.92                    | 7400    | 4681.61                     | 0.63                         | 5000              | 2400               |
+| 12      | 18750   | 11378.59                    | 7400    | 4490.75                     | 0.75                         | 5000              | 2400               |
+| 13      | 21300   | 12399.12                    | 7400    | 4307.67                     | 0.88                         | 5000              | 2400               |
+| 14      | 23850   | 13317.52                    | 7400    | 4132.06                     | 1.02                         | 5000              | 2400               |
+| 15      | 26400   | 14140.44                    | 7400    | 3963.61                     | 1.16                         | 5000              | 2400               |
+| 16      | 28950   | 14874.13                    | 7400    | 3802.02                     | 1.30                         | 5000              | 2400               |
+| 17      | 31500   | 15524.49                    | 7400    | 3647.02                     | 1.44                         | 5000              | 2400               |
+| 18      | 34050   | 16097.11                    | 7400    | 3498.34                     | 1.59                         | 5000              | 2400               |
+| 19      | 36600   | 16597.24                    | 7400    | 3355.73                     | 1.74                         | 5000              | 2400               |
+| 20      | 39150   | 17029.84                    | 7400    | 3218.92                     | 1.89                         | 5000              | 2400               |
+| 21      | 41700   | 17399.58                    | 7400    | 3087.69                     | 2.05                         | 5000              | 2400               |
+| 22      | 44250   | 17710.87                    | 7400    | 2961.82                     | 2.20                         | 5000              | 2400               |
+| 23      | 46800   | 17967.86                    | 7400    | 2841.07                     | 2.36                         | 5000              | 2400               |
+| 24      | 49350   | 18174.46                    | 7400    | 2725.25                     | 2.52                         | 5000              | 2400               |
+| Média   |         |                             |         |                             | 0.93                         |                   |                    |
 
 ### Tabela de Churn Rate
 
 | Período | Cadastros | Cancelamentos | Usuarios ativos | Churn Rate | Pessoas alcançadas |
 | ------- | --------- | ------------- | --------------- | ---------- | ------------------ |
-| 1       | 30        | 2             | 28              | 6.67       | 66                 |
-| 2       | 30        | 2             | 56              | 6.67       | 66                 |
-| 3       | 30        | 2             | 84              | 6.67       | 66                 |
-| 4       | 60        | 3             | 141             | 5.00       | 166                |
-| 5       | 60        | 3             | 198             | 5.00       | 166                |
-| 6       | 60        | 3             | 255             | 5.00       | 166                |
-| 7       | 60        | 3             | 312             | 5.00       | 166                |
-| 8       | 60        | 3             | 369             | 5.00       | 166                |
-| 9       | 90        | 5             | 454             | 5.56       | 265                |
-| 10      | 90        | 5             | 539             | 5.56       | 265                |
-| 11      | 90        | 5             | 624             | 5.56       | 265                |
-| 12      | 90        | 5             | 709             | 5.56       | 265                |
-| 13      | 90        | 5             | 794             | 5.56       | 265                |
-| 14      | 90        | 5             | 879             | 5.56       | 265                |
-| 15      | 90        | 5             | 964             | 5.56       | 265                |
-| 16      | 90        | 5             | 1049            | 5.56       | 265                |
-| 17      | 90        | 5             | 1134            | 5.56       | 265                |
-| 18      | 90        | 5             | 1219            | 5.56       | 265                |
-| 19      | 90        | 5             | 1304            | 5.56       | 265                |
-| 20      | 90        | 5             | 1389            | 5.56       | 265                |
-| 21      | 90        | 5             | 1474            | 5.56       | 265                |
-| 22      | 90        | 5             | 1559            | 5.56       | 265                |
-| 23      | 90        | 5             | 1644            | 5.56       | 265                |
-| 24      | 90        | 5             | 1729            | 5.56       | 265                |
-| Média   |           |               |                 | 5.58       |                    |
+| 1       | 0         | 0             | 0               | 0.00       | 0                  |
+| 2       | 0         | 0             | 0               | 0.00       | 0                  |
+| 3       | 0         | 0             | 0               | 0.00       | 0                  |
+| 4       | 60        | 3             | 57              | 5.00       | 166                |
+| 5       | 60        | 3             | 114             | 5.00       | 166                |
+| 6       | 60        | 3             | 171             | 5.00       | 166                |
+| 7       | 60        | 3             | 228             | 5.00       | 166                |
+| 8       | 60        | 3             | 285             | 5.00       | 166                |
+| 9       | 90        | 5             | 370             | 5.56       | 265                |
+| 10      | 90        | 5             | 455             | 5.56       | 265                |
+| 11      | 90        | 5             | 540             | 5.56       | 265                |
+| 12      | 90        | 5             | 625             | 5.56       | 265                |
+| 13      | 90        | 5             | 710             | 5.56       | 265                |
+| 14      | 90        | 5             | 795             | 5.56       | 265                |
+| 15      | 90        | 5             | 880             | 5.56       | 265                |
+| 16      | 90        | 5             | 965             | 5.56       | 265                |
+| 17      | 90        | 5             | 1050            | 5.56       | 265                |
+| 18      | 90        | 5             | 1135            | 5.56       | 265                |
+| 19      | 90        | 5             | 1220            | 5.56       | 265                |
+| 20      | 90        | 5             | 1305            | 5.56       | 265                |
+| 21      | 90        | 5             | 1390            | 5.56       | 265                |
+| 22      | 90        | 5             | 1475            | 5.56       | 265                |
+| 23      | 90        | 5             | 1560            | 5.56       | 265                |
+| 24      | 90        | 5             | 1645            | 5.56       | 265                |
+| Média   |           |               |                 | 4.75       |                    |
 
 ### Tabela de Custo de Aquisição de Cliente (CAC)
 
 | Período | Investimento | Novos usuários | CAC   |
 | ------- | ------------ | -------------- | ----- |
-| 1       | 600          | 30             | 20.00 |
-| 2       | 600          | 28             | 21.43 |
-| 3       | 600          | 28             | 21.43 |
+| 1       | 0            | 0              | 0.00  |
+| 2       | 0            | 0              | 0.00  |
+| 3       | 0            | 0              | 0.00  |
 | 4       | 1500         | 57             | 26.32 |
 | 5       | 1500         | 57             | 26.32 |
 | 6       | 1500         | 57             | 26.32 |
@@ -109,7 +109,7 @@ Para os meses seguintes os valores de Marketing irão variar na expectativa de a
 | 22      | 2400         | 85             | 28.24 |
 | 23      | 2400         | 85             | 28.24 |
 | 24      | 2400         | 85             | 28.24 |
-| Média   |              |                | 26.93 |
+| Média   |              |                | 24.31 |
 
 ### Lifetime Value (LTV)
 
@@ -117,11 +117,11 @@ A partir de um plano mínimo de 12 meses, o LTV se estabelece em R$360,00 por us
 
 ## Período de Retorno
 
-O período de retorno é de 13 meses, onde os custos já foram cobertos pelos lucros.
+O período de retorno é de 14 meses, onde os custos já foram cobertos pelos lucros.
 
 ## Índice Benefício-Custo
 
-O IBC médio previsto para o fim dos 24 meses é de 1,12.
+O IBC médio previsto para o fim dos 24 meses é de 0,93.
 
 ## Benefício
 
