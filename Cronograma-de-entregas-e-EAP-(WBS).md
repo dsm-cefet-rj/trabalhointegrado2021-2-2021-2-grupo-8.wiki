@@ -6,3 +6,7 @@
 ![Cronograma](https://i.ibb.co/zFpKpCq/Cronograma.png)
 
 # EAP (WBS)
+
+Link para download [aqui](https://cefetrjbr-my.sharepoint.com/:b:/g/personal/18367065700_cefet-rj_br/ER2wT-vhp-JIj9AlIBL_zlUBATy_4WqkM7NngvBzxYtJFw?e=KBwmgo)
+![EAP (WBS)](https://i.ibb.co/xmgYnjh/image.png)
+
