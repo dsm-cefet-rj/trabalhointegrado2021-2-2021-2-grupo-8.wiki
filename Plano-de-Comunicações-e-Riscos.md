@@ -13,3 +13,8 @@
 ### Analíse Quantitativa de Riscos
 
 ![](https://i.ibb.co/Dz71yFp/image.png)
+
+### Plano de Comunicação
+
+![](https://i.ibb.co/nknkXvG/image.png)
+
