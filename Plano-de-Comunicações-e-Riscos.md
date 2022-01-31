@@ -1,5 +1,7 @@
 ## Plano de Comunicações
 
+![](https://i.ibb.co/nknkXvG/image.png)
+
 ## Riscos
 
 ### EAR (Estrutura Analítica de Riscos)
@@ -14,6 +16,4 @@
 
 ![](https://i.ibb.co/Dz71yFp/image.png)
 
-### Plano de Comunicação
 
-![](https://i.ibb.co/nknkXvG/image.png)
