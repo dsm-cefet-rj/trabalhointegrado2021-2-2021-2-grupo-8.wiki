@@ -16,5 +16,5 @@
 
 ### Plano de Comunicação
 
-![](https://i.ibb.co/nknkXvG/image.png)
 
+![](https://ibb.co/WV81JDK)
