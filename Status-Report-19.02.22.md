@@ -14,4 +14,4 @@
  
 # Report de Qualidade
 
-Na reunião do dia 15/02/22 o grupo de PSW mostrou o funcionamento do software de forma superficial, onde as funcionalidade do software estão funcionando como o desejado. Porém ainda será realizado um teste mais profundo, pelo Grupo de Engenharia de Software, onde não será levado em conta somente as funcionalidades do software, mas também será levado em conta alguns aspectos como a quantidade máxima de caracteres nos inputs do usuário e o validamento das informações. 
+Na reunião do dia 15/02/22 o grupo de PSW mostrou o funcionamento do software de forma superficial, onde as funcionalidade do software estão funcionando como o desejado. Porém ainda será realizado um teste mais profundo, pelo Grupo de Engenharia de Software, onde não será levado em conta somente as funcionalidades do software, mas também será levado em conta alguns aspectos como a quantidade máxima de caracteres nos inputs do usuário e a validação das informações. 
