@@ -1,7 +1,7 @@
 # Status Report
 
-![](https://cdn.discordapp.com/attachments/887142340559532103/945406564079112262/unknown.png)
-![](https://cdn.discordapp.com/attachments/887142340559532103/945400756243140628/unknown.png)
+![](https://cdn.discordapp.com/attachments/887142340559532103/945416097174257714/unknown.png)
+![](https://cdn.discordapp.com/attachments/887142340559532103/945414908751785984/unknown.png)
 
 # Report de Comunicação
 
