@@ -7,7 +7,7 @@
 
 * Grupo de Engenharia de Software tentou realizar uma agendamento de reunião, via chat do Teams. [12/02/22]
 * Agendamento da Reunião semanal com o grupo de PSW, via chat do Teams, para mostrar o funcionamento do software. [15/02/22]
-* Ocorreu a reunião semanal, via vídeo chamada do Teams, onde o grupo de PSW mostra o funcionamento do software. [15/02/22]
+* Ocorreu a reunião semanal, via vídeo chamada do Teams, onde o grupo de PSW mostrou o funcionamento do software. [15/02/22]
 * Grupo de Gerência de Projetos coletou informações, via chat do Teams, para o status report semanal. [19/02/22]
 * Grupo de Gerência de Projetos coletou informações, via chat do Teams, sobre o andamento do trabalho do grupo de Engenharia de Software. [19/02/22]
 * Agendamento da reunião semanal com o grupo de Gerência de Projetos, via chat do Teams, para mostrar o Status Report. [21/02/22]
