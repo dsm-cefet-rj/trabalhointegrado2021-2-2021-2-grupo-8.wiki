@@ -4,7 +4,7 @@
 | ------------------- | ------------ | ---------- | ------ | --------- | ------ |
 | Nickolas            |              |            |        |           | D/C    |
 | Arthur              |              |            |        | D/C       |        |
-| Vinicius            |              |            |C       | D         |        |
+| Vinicius            | C            |            |        | D         |        |
 
 Legenda:
 D - Situação Desejada
