@@ -1,0 +1,1 @@
+A documentação se encontra em: [https://docs.google.com/document/d/1kLp2dwG2SrXzLF07UWXQVNqJFl2ztAdgIH1wjyRjftQ/edit?usp=sharing](https://docs.google.com/document/d/1kLp2dwG2SrXzLF07UWXQVNqJFl2ztAdgIH1wjyRjftQ/edit?usp=sharing)
